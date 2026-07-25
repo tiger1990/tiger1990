@@ -29,6 +29,8 @@ fun main() {
 ```
 ## 🚀 About Me
 
+I'm a software engineer who enjoys solving meaningful problems and building impactful software through collaboration and continuous learning. I thrive when working with curious, positive-minded engineers who challenge each other to grow. What keeps me grounded is my perspective on life: Earth is just one planet in an unimaginably vast universe, reminding me how small we are in the grand scheme of existence. That realization diminishes ego and strengthens my curiosity, gratitude, and respect for every opportunity to learn from others. I believe the best ideas emerge through humility, open collaboration, and a genuine passion for creating solutions. For me, life is an exciting journey of learning, building, and making a positive impact—one problem at a time.
+
 - 💻 Android + Backend Engineer (Kotlin/Java)
 - Strong interest in mobile applications
 - ⚡ Strong interest in scalable backend systems
