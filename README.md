@@ -57,5 +57,5 @@ I thrive on turning ideas into action—building **MVPs** and **PoCs** to test c
 - 🐙 GitHub: https://github.com/tiger1990
 - 🐦 Twitter: https://twitter.com/deepak71990
 
-
+[![GitHub Streak](https://streak-stats.demolab.com?user=tiger1990&theme=ocean-gradient&hide_border=true&border_radius=6&short_numbers=true&date_format=j%20M%5B%20Y%5D&card_width=800&card_height=200)](https://git.io/streak-stats)
 
